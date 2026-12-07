@@ -1,0 +1,6 @@
+{
+  "name": "MediKin",
+  "description": "Application mobile et clinique de gestion des services hospitaliers : rendez-vous, services médicaux, examens, dossiers patients et pharmacie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
